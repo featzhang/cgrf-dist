@@ -1,27 +1,27 @@
 # CGRF Version Manifest
-# Generated at 2026-06-30T17:31:08Z
-# For more details, see: https://github.com/featzhang/China-Gas-Reception-Fee-System/releases/tag/v0.0.2
+# Generated at 2026-06-30T17:32:33Z
+# For more details, see: https://github.com/featzhang/China-Gas-Reception-Fee-System/releases/tag/v0.0.1
 
-latest.version=0.0.2
+latest.version=0.0.1
 latest.releaseDate=2026-06-30
-latest.releaseNotes=https://github.com/featzhang/China-Gas-Reception-Fee-System/releases/tag/v0.0.2
+latest.releaseNotes=https://github.com/featzhang/China-Gas-Reception-Fee-System/releases/tag/v0.0.1
 
 # macOS - Universal (Intel + Apple Silicon)
-macOS.x64_universal.version=0.0.2
+macOS.x64_universal.version=0.0.1
 macOS.x64_universal.url=
 macOS.x64_universal.sha256=
 
 # Windows - x86_64
-windows.x64.version=0.0.2
+windows.x64.version=0.0.1
 windows.x64.url=
 windows.x64.sha256=
 
 # Linux - x86_64 DEB
-linux.x64_deb.version=0.0.2
+linux.x64_deb.version=0.0.1
 linux.x64_deb.url=
 linux.x64_deb.sha256=
 
 # Linux - x86_64 AppImage
-linux.x64_appimage.version=0.0.2
+linux.x64_appimage.version=0.0.1
 linux.x64_appimage.url=
 linux.x64_appimage.sha256=
